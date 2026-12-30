@@ -1,0 +1,30 @@
+[project]
+name = "cu-cpbs-7602"
+version = "0.0.1"
+
+[tool.ruff]
+target-version = "py38"
+lint.ignore = [
+    "E501",  # line-too-long (black should handle)
+]
+line-length = 88
+lint.select = [
+    "B",  # flake8-bugbear
+    "C",  # flake8-comprehensions
+    "C90",  # mccabe
+    "E",  # pycodestyle errors
+    "F",  # pyflakes
+    "I",  # isort
+    "UP",  # pyupgrade
+    "W",  # pycode warnings
+]
+builtins = ["display"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 19
+
+[tool.ruff.lint.per-file-ignores]
+"slides/py/*-hands_on-solved.py" = ["E402"]
+"slides/py/*-hands_on-empty.py" = ["E402", "F401", "F821"]
+"slides/py/lecture*.py" = ["E402"]
+"slides/py/*.py" = ["B018"]

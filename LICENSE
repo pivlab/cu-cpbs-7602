@@ -1,0 +1,19 @@
+CPBS 7602: Introduction to Big Data in the Biomedical Sciences
+
+The licenses in this repository cover only the content that Milton Pividori
+wrote or made alone:
+
+* Code: CC0 1.0 Universal (see LICENSE-CODE).
+* Text, slides and his own figures: Creative Commons Attribution 4.0
+  International (see LICENSE-CONTENT).
+
+Everything else is NOT licensed here, and all rights stay with its authors:
+
+* Text, code and figures from Applied Machine Learning (Cornell CS5785), by
+  Volodymyr Kuleshov, on which several notebooks are based.
+* Material co-authored with, or based on slides by, Lauren Vanderlinden.
+* Third-party figures, screenshots and logos.
+
+The "License" section of README.md says which notebooks are in each group.
+Rights holders who want material removed can open an issue at
+https://github.com/pivlab/cu-cpbs-7602/issues.
